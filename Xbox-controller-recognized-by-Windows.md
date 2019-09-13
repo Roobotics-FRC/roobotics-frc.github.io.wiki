@@ -1,0 +1,1 @@
+Sometimes when you plug an Xbox controller into a drive laptop, it is recognized by Windows as an Xbox controller and a full-screen non-closable popup will appear, along with other windows. Close all the windows that you can. The last is a window of the `Xbox Game Bar` application, which you can close by hitting the Windows key or using Task Manager.
