@@ -1,0 +1,1 @@
+* Copy `TalonSRXLib.so` to `/usr/local/frc/lib` as `libTalonSRXLib.so` (not renaming it will cause errors!)
