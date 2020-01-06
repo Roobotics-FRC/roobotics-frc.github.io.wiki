@@ -14,6 +14,9 @@
    1. Right-click
    1. Open file location
    1. Open the `ReleaseNotes` file and make sure the version in it is the same as the latest version on the [Git Bash website](https://gitforwindows.org)
+   1. If not, download the latest version from [the Git Bash website](https://gitforwindows.org) and install it
+      1. Ensure that the option about making it accessible to other tools is the middle, moderate option
+      1. Ensure that the end-of-line settings are the middle (checkout as-is, commit Unix-style)
 1. Install the correct version of Java (as of now, it is Java 11)
    1. Open a command prompt and check the current version of Java (`java -version`)
    1. If it's not the same as the latest version on the [Java 11 website](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html), download and install the latest version using the Oracle account in our LastPass.
@@ -25,4 +28,5 @@
       1. Add a path by clicking "New" and adding the bin directory of your new Java installation (the current path is `C:\Program Files\Java\jdk-11.0.5\bin`)
 
 ## After Kickoff:
-1. 
+1. Download the FRC Game Tools (as of 2020, found [here](https://www.ni.com/en-us/support/downloads/drivers/download.frc-game-tools.html), but one can otherwise search "frc game tools `<year>`")
+   1. Use the activation code from our head mentor's account on [firstinspires.org](firstinspires.org)
