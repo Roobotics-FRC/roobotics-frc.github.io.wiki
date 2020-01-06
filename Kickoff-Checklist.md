@@ -1,13 +1,13 @@
-# Before Kickoff:
+## Before Kickoff:
 1. Update IntelliJ
    1. Download the new installer from [the IntelliJ IDEA CE website](https://www.jetbrains.com/idea/download/)
    1. Run the installer. It will prompt you to uninstall the old version. Do so.
-   1. Create all file associations, *[other settings that I forget about]
+   1. Create all file associations, *[other settings that I forget about]*
    1. Run IntelliJ and set the theme to dark mode (Darcula)
 1. Update PyCharm
    1. Download the new installer from [the PyCharm Community Edition website](https://www.jetbrains.com/pycharm/download/)
    1. Run the installer. It will prompt you to uninstall the old version. Do so.
-   1. Create all file associations, *[other settings that I forget about]
+   1. Create all file associations, *[other settings that I forget about]*
    1. Run PyCharm and set the theme to dark mode (Darcula)
 1. Update Chrome
 1. Ensure that Git Bash is updated
@@ -24,5 +24,5 @@
       1. Delete old entries that look like they are Java (if they include `jdk`, `java`, `oracle`, or similar terms)
       1. Add a path by clicking "New" and adding the bin directory of your new Java installation (the current path is `C:\Program Files\Java\jdk-11.0.5\bin`)
 
-# After Kickoff:
+## After Kickoff:
 1. 
