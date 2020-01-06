@@ -1,0 +1,28 @@
+# Before Kickoff:
+1. Update IntelliJ
+   1. Download the new installer from [the IntelliJ IDEA CE website](https://www.jetbrains.com/idea/download/)
+   1. Run the installer. It will prompt you to uninstall the old version. Do so.
+   1. Create all file associations, *[other settings that I forget about]
+   1. Run IntelliJ and set the theme to dark mode (Darcula)
+1. Update PyCharm
+   1. Download the new installer from [the PyCharm Community Edition website](https://www.jetbrains.com/pycharm/download/)
+   1. Run the installer. It will prompt you to uninstall the old version. Do so.
+   1. Create all file associations, *[other settings that I forget about]
+   1. Run PyCharm and set the theme to dark mode (Darcula)
+1. Update Chrome
+1. Ensure that Git Bash is updated
+   1. Right-click
+   1. Open file location
+   1. Open the `ReleaseNotes` file and make sure the version in it is the same as the latest version on the [Git Bash website](https://gitforwindows.org)
+1. Install the correct version of Java (as of now, it is Java 11)
+   1. Open a command prompt and check the current version of Java (`java -version`)
+   1. If it's not the same as the latest version on the [Java 11 website](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html), download and install the latest version using the Oracle account in our LastPass.
+   1. Add Java to the system PATH
+      1. Search "env" in the Start menu and select "Edit the system environment variables"
+      1. Click "Environment Variables" (in the Advanced tab)
+      1. Find "Path" in the "System variables" section and click "Edit" under it
+      1. Delete old entries that look like they are Java (if they include `jdk`, `java`, `oracle`, or similar terms)
+      1. Add a path by clicking "New" and adding the bin directory of your new Java installation (the current path is `C:\Program Files\Java\jdk-11.0.5\bin`)
+
+# After Kickoff:
+1. 
