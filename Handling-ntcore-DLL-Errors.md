@@ -1,0 +1,2 @@
+1. Remove any old versions of Visual C++ in Settings > Apps > Apps & features (or "Add or remove programs")
+1. Install the latest version of Visual C++ (at time of writing, [2015-2019](https://support.microsoft.com/en-us/2977003/the-latest-supported-visual-c-downloads)). **Make sure to install both the x86 *and* x64 versions; Driver Station won't work otherwise.**
