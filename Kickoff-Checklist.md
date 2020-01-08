@@ -30,3 +30,4 @@
 ## After Kickoff:
 1. Download the FRC Game Tools (as of 2020, found [here](https://www.ni.com/en-us/support/downloads/drivers/download.frc-game-tools.html), but one can otherwise search "frc game tools `<year>`")
    1. Use the activation code from our head mentor's account on [firstinspires.org](firstinspires.org)
+1. Install the FRC Radio Configuration Utility on at least one laptop (you'll need this to flash the radio in the Kit of Parts and old radios you want to reuse). Google "FRC radio configuration utility [year]" to try to find it; its online location seems to be variable from year to year.
